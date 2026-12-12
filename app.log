@@ -1,0 +1,19 @@
+2026-12-01T10:00:00 web ERROR Request failed
+2026-12-01T10:01:00 web WARNING Slow response
+2026-12-01T10:02:00 web WARNING High latency
+2026-12-01T10:03:00 web WARNING Retry started
+2026-12-01T10:04:00 web WARNING Cache miss
+2026-12-01T10:05:00 web WARNING Connection slow
+2026-12-01T10:06:00 web ERROR Request timeout
+2026-12-01T10:07:00 db ERROR Database failure
+2026-12-01T10:08:00 db ERROR Query failed
+2026-12-01T10:09:00 db WARNING Slow query
+2026-12-01T10:10:00 db WARNING Connection pool high
+2026-12-01T10:11:00 db WARNING Replication lag
+2026-12-01T10:12:00 auth ERROR Login failure
+2026-12-01T10:13:00 auth WARNING Invalid token
+2026-12-01T10:14:00 auth WARNING Session expiring
+2026-12-01T10:15:00 payments ERROR Payment failed
+2026-12-01T10:16:00 payments WARNING Payment delayed
+### log rotated ###
+corrupted entry
